@@ -6,7 +6,7 @@
 
 Name:           rust-%{crate}
 Version:        3.0.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Extensible, strongly-typed implementation of OAuth2
 
 # Upstream license specification: MIT/Apache-2.0
@@ -155,18 +155,6 @@ which use "reqwest-0-10" feature of "%{crate}" crate.
 %files       -n %{name}+reqwest-0-10-devel
 %ghost %{cargo_registry}/%{crate}-%{version_no_tilde}/Cargo.toml
 
-%package     -n %{name}+reqwest-0-9-devel
-Summary:        %{summary}
-BuildArch:      noarch
-
-%description -n %{name}+reqwest-0-9-devel %{_description}
-
-This package contains library source intended for building other packages
-which use "reqwest-0-9" feature of "%{crate}" crate.
-
-%files       -n %{name}+reqwest-0-9-devel
-%ghost %{cargo_registry}/%{crate}-%{version_no_tilde}/Cargo.toml
-
 %package     -n %{name}+reqwest-010-devel
 Summary:        %{summary}
 BuildArch:      noarch
@@ -177,18 +165,6 @@ This package contains library source intended for building other packages
 which use "reqwest-010" feature of "%{crate}" crate.
 
 %files       -n %{name}+reqwest-010-devel
-%ghost %{cargo_registry}/%{crate}-%{version_no_tilde}/Cargo.toml
-
-%package     -n %{name}+reqwest-09-devel
-Summary:        %{summary}
-BuildArch:      noarch
-
-%description -n %{name}+reqwest-09-devel %{_description}
-
-This package contains library source intended for building other packages
-which use "reqwest-09" feature of "%{crate}" crate.
-
-%files       -n %{name}+reqwest-09-devel
 %ghost %{cargo_registry}/%{crate}-%{version_no_tilde}/Cargo.toml
 
 %prep
@@ -211,5 +187,7 @@ which use "reqwest-09" feature of "%{crate}" crate.
 %endif
 
 %changelog
+* Mon Apr 12 16:04:00 CEST 2021 Jens Reimann <jreimann@redhat.com> - 3.0.0-2
+- Drop reqwest 0.9 feature from the build
 * Thu Apr 08 08:20:51 CEST 2021 Jens Reimann <jreimann@redhat.com> - 3.0.0-1
 - Initial package
