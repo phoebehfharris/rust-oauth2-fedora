@@ -6,7 +6,7 @@
 
 Name:           rust-%{crate}
 Version:        3.0.0
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        Extensible, strongly-typed implementation of OAuth2
 
 # Upstream license specification: MIT/Apache-2.0
@@ -187,6 +187,9 @@ which use "reqwest-010" feature of "%{crate}" crate.
 %endif
 
 %changelog
+* Fri Jan 21 2022 Fedora Release Engineering <releng@fedoraproject.org> - 3.0.0-4
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_36_Mass_Rebuild
+
 * Fri Jul 23 2021 Fedora Release Engineering <releng@fedoraproject.org> - 3.0.0-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
 
